@@ -1,0 +1,9 @@
+flask>=2.0
+nltk
+googletrans==4.0.0-rc1
+langdetect
+pytesseract
+pillow
+pdfplumber
+python-docx
+scikit-learn
